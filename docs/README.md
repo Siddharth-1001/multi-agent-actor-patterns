@@ -61,8 +61,10 @@ Messages sent to failed or non-existent actors are routed to a `DeadLetterActor`
 
 ## Quickstart
 
+This project is not published on PyPI. The `maap` package there is an unrelated audio library, so install from this repository:
+
 ```bash
-pip install maap
+pip install "maap @ git+https://github.com/Siddharth-1001/multi-agent-actor-patterns.git"
 ```
 
 ### Run the Research Agent Example

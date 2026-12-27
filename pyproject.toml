@@ -29,11 +29,11 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/siddharthbhalsod/multi-agent-actor-patterns"
-Documentation = "https://github.com/siddharthbhalsod/multi-agent-actor-patterns/tree/main/docs"
-Repository = "https://github.com/siddharthbhalsod/multi-agent-actor-patterns"
-Issues = "https://github.com/siddharthbhalsod/multi-agent-actor-patterns/issues"
-Changelog = "https://github.com/siddharthbhalsod/multi-agent-actor-patterns/blob/main/docs/CHANGELOG.md"
+Homepage = "https://github.com/Siddharth-1001/multi-agent-actor-patterns"
+Documentation = "https://github.com/Siddharth-1001/multi-agent-actor-patterns/tree/master/docs"
+Repository = "https://github.com/Siddharth-1001/multi-agent-actor-patterns"
+Issues = "https://github.com/Siddharth-1001/multi-agent-actor-patterns/issues"
+Changelog = "https://github.com/Siddharth-1001/multi-agent-actor-patterns/blob/master/docs/CHANGELOG.md"
 
 [project.optional-dependencies]
 dev = [
