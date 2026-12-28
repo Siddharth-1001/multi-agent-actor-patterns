@@ -1,5 +1,7 @@
 # MAAP — Multi-Agent Actor Patterns
 
+> **Not maintained since December 2026.** The code and tests work, and stay here as a reference for supervision, bounded mailboxes and dead letters in async Python. No new features are planned.
+
 [![CI](https://github.com/Siddharth-1001/multi-agent-actor-patterns/actions/workflows/ci.yml/badge.svg)](https://github.com/Siddharth-1001/multi-agent-actor-patterns/actions)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
