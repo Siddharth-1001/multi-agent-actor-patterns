@@ -60,6 +60,7 @@ asyncio.run(main())
 ### Supervised Workers
 
 ```python
+import asyncio
 from maap import SupervisorActor, Actor, ActorSystem, RestartStrategy
 
 class WorkerActor(Actor):
@@ -83,6 +84,7 @@ async def main():
         supervisor = system.spawn(MySupervisor)
         await system.send(supervisor.address, "do work")
         await system.send(supervisor.address, "crash")  # auto-restarted!
+        await asyncio.sleep(0.1)
 
 asyncio.run(main())
 ```
