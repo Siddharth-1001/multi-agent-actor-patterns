@@ -1,6 +1,6 @@
 # MAAP — Multi-Agent Actor Patterns
 
-[![CI](https://github.com/Siddharth-1001/multi-agent-actor-patterns/actions/workflows/ci.yml/badge.svg)](https://github.com/Siddharth-1001/multi-agent-actor-patterns/actions)
+[![CI](https://github.com/siddharthbhalsod/multi-agent-actor-patterns/actions/workflows/ci.yml/badge.svg)](https://github.com/siddharthbhalsod/multi-agent-actor-patterns/actions)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Status: Alpha](https://img.shields.io/badge/status-alpha-orange.svg)]()
@@ -27,13 +27,13 @@ In 2026, LLMs handle 95% of routine tasks — but the remaining 5% (coordination
 This project is not published on PyPI. The `maap` package there is an unrelated audio library, so install from this repository:
 
 ```bash
-pip install "maap @ git+https://github.com/Siddharth-1001/multi-agent-actor-patterns.git"
+pip install "maap @ git+https://github.com/siddharthbhalsod/multi-agent-actor-patterns.git"
 ```
 
 Or from source:
 
 ```bash
-git clone https://github.com/Siddharth-1001/multi-agent-actor-patterns.git
+git clone https://github.com/siddharthbhalsod/multi-agent-actor-patterns.git
 cd multi-agent-actor-patterns
 pip install -e ".[dev]"
 ```
@@ -182,7 +182,7 @@ docs/                    # Architecture, changelog, contributing guide
 
 ```bash
 # Setup
-git clone https://github.com/Siddharth-1001/multi-agent-actor-patterns.git
+git clone https://github.com/siddharthbhalsod/multi-agent-actor-patterns.git
 cd multi-agent-actor-patterns
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
